@@ -4,8 +4,4 @@ second-year mathematics student at the university of waterloo.
 
 incoming machine learning research intern at sickkids.
 
-i'm interested in ml, deep learning, and ai, from the math underneath to the systems built on top.
-
-[website ↗](https://zainbabar.dev)
-
-[linkedin](https://www.linkedin.com/in/zain-babar-ba94571aa/) · [email](mailto:z4babar@uwaterloo.ca) · [x](https://x.com/zainbabarrr)
+[website ↗](https://zainbabar.dev) [linkedin](https://www.linkedin.com/in/zain-babar-ba94571aa/) · [email](mailto:z4babar@uwaterloo.ca) · [x](https://x.com/zainbabarrr)
